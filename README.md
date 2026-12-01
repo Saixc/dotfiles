@@ -2,7 +2,7 @@
 
 Minimal, translucent **Catppuccin Mocha** Wayland setup for **MangoWC** on Arch / CachyOS.
 
-![Desktop Preview](preview.png)
+![Desktop Preview](desktop.png)
 
 ## Components
 
