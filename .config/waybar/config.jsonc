@@ -14,6 +14,7 @@
     ],
     "modules-center": [
         "clock",
+        "mpris",
         "mango/window"
     ],
     "modules-right": [
@@ -24,7 +25,6 @@
         "custom/power"
     ],
 
-    // --- Left Island ---
     "mango/workspaces": {
         "format": "{name}",
         "on-click": "activate",
@@ -44,7 +44,6 @@
         "ignore-list": ["waybar"]
     },
 
-    // --- Center Dynamic Island ---
     "clock": {
         "interval": 1,
         "timezone": "Asia/Dhaka",
@@ -53,13 +52,30 @@
         "tooltip-format": "<tt><small>{calendar}</small></tt>"
     },
 
+    "mpris": {
+        "format": "·  {player_icon} {title}",
+        "format-paused": "·  {status_icon} {title}",
+        "max-length": 24,
+        "player-icons": {
+            "default": "  ",
+            "spotify": "",
+            "firefox": "",
+            "librewolf": ""
+        },
+        "status-icons": {
+            "paused": ""
+        },
+        "on-click": "playerctl play-pause",
+        "on-scroll-up": "playerctl next",
+        "on-scroll-down": "playerctl previous"
+    },
+
     "mango/window": {
         "format": "·  {}",
-        "max-length": 28,
+        "max-length": 24,
         "separate-outputs": true
     },
 
-    // --- Right Island ---
     "memory": {
         "interval": 3,
         "format": " {used:0.1f}G",
@@ -90,6 +106,6 @@
     "custom/power": {
         "format": "⏻",
         "tooltip": false,
-        "on-click": "fuzzel --dmenu -p \"Power > \" <<< \"Lock\nLogout\nReboot\nShutdown\" | xargs -I{} sh -c 'case {} in Logout) mmsg -d quit;; Reboot) systemctl reboot;; Shutdown) systemctl poweroff;; esac'"
+        "on-click": "fuzzel --dmenu -p \"Power > \" <<< \"Lock\nLogout\nReboot\nShutdown\" | xargs -I{} sh -c 'case {} in Lock) hyprlock;; Logout) mmsg -d quit;; Reboot) systemctl reboot;; Shutdown) systemctl poweroff;; esac'"
     }
 }

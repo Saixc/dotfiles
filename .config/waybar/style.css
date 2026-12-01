@@ -147,3 +147,12 @@ window#waybar {
 #custom-power:hover {
     background-color: #ffffff;
 }
+
+#mpris {
+    color: #a6e3a1;
+    font-weight: 600;
+    padding-left: 6px;
+}
+#mpris.paused {
+    color: #7f849c;
+}
