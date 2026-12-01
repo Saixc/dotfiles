@@ -6,9 +6,9 @@ sudo pacman -S --needed --noconfirm \
     waybar fuzzel mako kitty fish swaybg \
     grim slurp wl-clipboard sway-contrib libnotify \
     ttf-jetbrains-mono-nerd inter-font noto-fonts-emoji wtype \
-    wlr-randr hyprlock playerctl \
+    wlr-randr hyprlock playerctl cliphist \
     xdg-desktop-portal xdg-desktop-portal-gtk gnome-themes-extra \
-    papirus-icon-theme bibata-cursor-theme qt5ct qt6ct kvantum
+    papirus-icon-theme qt5ct qt6ct kvantum
 
 echo "Linking dotfiles..."
 mkdir -p ~/.config ~/.local/bin ~/Pictures/Screenshots

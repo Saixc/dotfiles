@@ -16,8 +16,8 @@ window#waybar {
 .modules-left,
 .modules-center,
 .modules-right {
-    background-color: rgba(11, 11, 16, 0.94);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    background-color: #08080c;
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: 999px;
     padding: 3px 8px;
 }
@@ -60,8 +60,8 @@ window#waybar {
 }
 
 #layout {
-    color: #a6e3a1;
-    background-color: rgba(255, 255, 255, 0.07);
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.10);
     border-radius: 999px;
     padding: 2px 10px;
     margin-left: 4px;
@@ -149,7 +149,7 @@ window#waybar {
 }
 
 #mpris {
-    color: #a6e3a1;
+    color: #ffffff;
     font-weight: 600;
     padding-left: 6px;
 }
