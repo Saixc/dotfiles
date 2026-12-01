@@ -1,16 +1,54 @@
-font=JetBrainsMono Nerd Font 11
-background-color=#11111bcc
-text-color=#cdd6f4
-border-color=#89b4fa
-border-size=2
-border-radius=10
-padding=12
-margin=12
-width=320
-height=120
-default-timeout=5000
-anchor=top-right
+# ==============================================================================
+#  Mako Configuration - Dynamic Island (iOS + Nothing OS Mix)
+# ==============================================================================
 
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-center
+layer=overlay
+
+# Pill Geometry & Positioning (drops right under your center Waybar island)
+width=380
+height=110
+margin=8,0,0,0
+padding=14,18
+border-size=1
+border-radius=22
+
+# Deep Obsidian Pill + Subtle Glass Border
+background-color=#08080cf2
+text-color=#ffffff
+border-color=#ffffff29
+progress-color=over #ffffff22
+
+# Icons & Text Formatting
+icons=1
+max-icon-size=40
+icon-location=left
+markup=1
+actions=1
+format=<b>%s</b>\n<span color="#a6adc8">%b</span>
+
+# Behavior & Grouping
+default-timeout=4500
+ignore-timeout=0
+max-visible=3
+group-by=app-name
+sort=-time
+
+# Mouse Controls
+on-button-left=invoke-default-action
+on-button-middle=dismiss-all
+on-button-right=dismiss
+
+# Nothing OS Red Accent for Important / Urgent Notifications
 [urgency=high]
+background-color=#0b0b10fa
 border-color=#f38ba8
+border-size=2
 default-timeout=0
+
+# Clean Screenshot Notification Styling
+[summary~="Screenshot.*"]
+border-color=#89b4fa66
+default-timeout=3500
+
