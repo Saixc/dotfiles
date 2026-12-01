@@ -1,0 +1,9 @@
+#!/bin/sh
+CHOICE=$(printf "    Shutdown\n    Reboot\n    Suspend\n    Logout" | fuzzel --dmenu -p "Power > " -l 4 -w 20)
+
+case "$CHOICE" in
+    *Shutdown*) systemctl poweroff ;;
+    *Reboot*)   systemctl reboot ;;
+    *Suspend*)  systemctl suspend ;;
+    *Logout*)   killall mango ;;
+esac
