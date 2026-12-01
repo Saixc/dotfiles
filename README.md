@@ -20,7 +20,7 @@ cd ~/dotfiles
 - **Notifications:** Mako
 - **Terminal & Shell:** Kitty + Fish + Fastfetch
 - **Wallpaper & Lock:** `swaybg` + `hyprlock`
-- **Theme & Icons:** Adwaita-dark / Fusion Dark, Papirus-Dark, Bibata-Modern-Classic, JetBrainsMono Nerd Font
+- **Fonts & Theme:** JetBrainsMono Nerd Font, Noto Emoji/CJK, Adwaita-dark / Fusion Dark, Papirus-Dark
 
 ## Keybindings
 

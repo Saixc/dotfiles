@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE}")" && pwd)"
 
 echo "==> Installing required packages..."
 sudo pacman -S --needed --noconfirm \
     waybar fuzzel mako swaybg kitty fish fastfetch \
     wl-clipboard cliphist wtype grim slurp swappy \
     pipewire wireplumber pavucontrol playerctl brightnessctl \
-    ttf-jetbrains-mono-nerd papirus-icon-theme gnome-themes-extra \
+    ttf-jetbrains-mono-nerd noto-fonts noto-fonts-emoji noto-fonts-cjk \
+    papirus-icon-theme gnome-themes-extra \
     xdg-desktop-portal xdg-desktop-portal-gtk
 
 echo "==> Backing up existing configs to ~/.config.bak..."
@@ -39,6 +40,8 @@ echo "==> Applying dark mode..."
 gsettings set org.gnome.desktop.interface color-scheme "prefer-dark" 2>/dev/null || true
 gsettings set org.gnome.desktop.interface gtk-theme "Adwaita-dark" 2>/dev/null || true
 gsettings set org.gnome.desktop.interface icon-theme "Papirus-Dark" 2>/dev/null || true
+
+fc-cache -f
 
 echo "==> Done! Log into MangoWC or press SUPER + R to reload."
 
