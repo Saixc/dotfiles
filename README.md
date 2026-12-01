@@ -31,7 +31,7 @@ Minimal, translucent **Catppuccin Mocha** Wayland setup for **MangoWC** on Arch 
 | `ALT + 1..9` | Move window to workspace |
 | `SUPER + N` | Switch window layout (`Tile`, `Scroller`, etc.) |
 | `ALT + F` | Toggle fullscreen |
-| `ALT + Backslash` | Toggle floating |
+| `SUPER + V` | Toggle floating |
 
 ## Quick Install (Fresh Arch / CachyOS)
 
