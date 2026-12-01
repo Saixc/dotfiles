@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+WALL_DIR="$HOME/dotfiles/wallpapers"
+
+# Pick a wallpaper from ~/dotfiles/wallpapers using Fuzzel
+SELECTED=$(ls -1 "$WALL_DIR" | grep -E "\.(png|jpg|jpeg)$" | fuzzel --dmenu -p "Wallpaper > ")
+[ -z "$SELECTED" ] && exit 0
+
+FULL_PATH="$WALL_DIR/$SELECTED"
+
+# Set active wallpaper symlink so startup & hyprlock always match
+ln -sf "$FULL_PATH" "$WALL_DIR/current.png"
+
+# Apply immediately with swaybg
+killall swaybg 2>/dev/null
+swaybg -i "$WALL_DIR/current.png" -m fill &
+
+notify-send "Wallpaper Updated" "$SELECTED" -i "$FULL_PATH"
+

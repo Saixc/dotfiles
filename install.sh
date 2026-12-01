@@ -22,6 +22,11 @@ if [ -f "$HOME/dotfiles/.local/bin/screenshot" ]; then
     chmod +x ~/.local/bin/screenshot
 fi
 
+if [ -f "$HOME/dotfiles/.local/bin/wallpaper-picker" ]; then
+    ln -sf "$HOME/dotfiles/.local/bin/wallpaper-picker" ~/.local/bin/wallpaper-picker
+    chmod +x ~/.local/bin/wallpaper-picker
+fi
+
 # System-wide dark theme, Inter font & Bibata cursor
 gsettings set org.gnome.desktop.interface color-scheme "prefer-dark" || true
 gsettings set org.gnome.desktop.interface gtk-theme "Adwaita-dark" || true
