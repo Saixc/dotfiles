@@ -2,7 +2,7 @@
 
 Minimalist, frosted-obsidian Wayland rice for **Arch Linux** built around **MangoWC**, **Waybar**, **Fuzzel**, **Mako**, and **Kitty**.
 
-![Desktop Preview](desktop.png)
+![Desktop Preview](screenshot.png)
 
 ## Stack
 - **Compositor:** MangoWC (Wayland)
