@@ -1,16 +1,8 @@
 #!/usr/bin/env bash
-LIST=$(python3 -c "
-import json, os
-p = os.path.expanduser(\"~/dotfiles/.local/bin/emojis.json\")
-data = json.load(open(p))
-for k, v in data.items():
-    print(f\"{k}  {\" \".join(v)}\")
-" 2>/dev/null)
-
-PICK=$(printf "%s\n" "$LIST" | fuzzel --dmenu -p "Emoji > " | awk "{print \$1}")
+PICK=$(fuzzel --dmenu -p "Emoji > " < "$HOME/dotfiles/.local/bin/emojis.txt" | awk "{print \$1}")
 [ -z "$PICK" ] && exit 0
 
 printf "%s" "$PICK" | wl-copy
-sleep 0.1
+sleep 0.15
 wtype "$PICK" 2>/dev/null || notify-send "Copied Emoji" "$PICK"
 
