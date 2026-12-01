@@ -1,2 +1,6 @@
 #!/bin/sh
-cliphist list | fuzzel --dmenu -p "Clipboard > " | cliphist decode | wl-copy
+SELECTION=$(cliphist list | fuzzel --dmenu -p "Clipboard > ")
+[ -z "$SELECTION" ] && exit 0
+printf "%s" "$SELECTION" | cliphist decode | wl-copy
+sleep 0.1
+wtype -M ctrl -k v -m ctrl
