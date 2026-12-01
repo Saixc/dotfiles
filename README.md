@@ -1,45 +1,36 @@
-# MangoWC Dotfiles
+# MangoWC Monochrome Dotfiles
 
-Minimal, **Dynamic Island (iOS + Nothing OS inspired)** Wayland setup for **MangoWC** on Arch / CachyOS.
+Minimalist, frosted-obsidian Wayland rice for **Arch Linux** built around **MangoWC**, **Waybar**, **Fuzzel**, **Mako**, and **Kitty**.
 
-![Desktop Preview](showcase.png)
+![Desktop Preview](preview.png)
 
-## Components
-
-| Role | Tool |
-| :--- | :--- |
-| **Window Manager** | MangoWC (`120Hz` + Catppuccin Mocha borders) |
-| **Status Bar** | Waybar (Floating 3-island layout, live `mpris` media pill, RAM, WirePlumber, power menu) |
-| **Notifications** | Mako (Top-center Dynamic Island drop-down banners) |
-| **Lock Screen** | `hyprlock` (Blurred wallpaper + matching obsidian pill clock) |
-| **App Launcher** | Fuzzel |
-| **Terminal & Shell** | Kitty + Fish (`folder >` minimal prompt) |
-| **Wallpaper** | `swaybg` |
-| **Screenshots** | `grimshot` (`grim` + `slurp` + `wl-clipboard`) |
+## Stack
+- **Compositor:** MangoWC (Wayland)
+- **Status Bar:** Waybar (3-island monochrome obsidian layout with Dynamic Island media/clock)
+- **Launcher & Clipboard:** Fuzzel + `cliphist` + `wtype` (auto-paste)
+- **Notifications:** Mako
+- **Terminal & Shell:** Kitty + Fish + Fastfetch
+- **Wallpaper & Lock:** `swaybg` + `hyprlock`
+- **Theme & Icons:** Adwaita-dark / Fusion Dark, Papirus-Dark, Bibata-Modern-Classic, JetBrainsMono Nerd Font
 
 ## Keybindings
 
 | Shortcut | Action |
 | :--- | :--- |
-| `SUPER + Space` | Open Fuzzel app launcher |
-| `SUPER + Q` | Open Kitty terminal |
-| `SUPER + C` | Close active window |
-| `SUPER + V` | Toggle floating / tiling |
-| `SUPER + L` | Lock screen (`hyprlock`) |
-| `SUPER + R` | Reload MangoWC config |
+| `SUPER + Space` | Open App Launcher (`fuzzel`) |
+| `SUPER + Q` | Open Terminal (`kitty`) |
+| `SUPER + C` | Close Active Window |
+| `SUPER + SHIFT + V` | Clipboard History with Auto-Paste (`cliphist`) |
+| `SUPER + SHIFT + S` | Area Screenshot (saves to `~/Pictures/Screenshots` + copies) |
+| `Print` | Fullscreen Screenshot |
+| `SUPER + 1..9` | Switch Workspace (1–9) |
+| `ALT + 1..9` | Move Window to Workspace (1–9) |
+| `SUPER + R` | Reload MangoWC Config |
 | `SUPER + M` | Exit MangoWC |
-| `SUPER + Shift + S` | Screenshot selected area (save + copy) |
-| `Print` | Screenshot full screen (save + copy) |
-| `SUPER + 1..9` | Switch workspace |
-| `ALT + 1..9` | Move window to workspace |
-| `SUPER + N` | Switch window layout (`Tile`, `Scroller`, etc.) |
-| `ALT + F` | Toggle fullscreen |
-| `XF86Audio*` | Hardware volume & media play/pause/next/prev |
 
-## Quick Install (Fresh Arch / CachyOS)
-
+## Quick Install (Arch Linux)
 ```bash
-git clone https://github.com/Saixc/dotfiles.git ~/dotfiles
-cd ~/dotfiles && ./install.sh
+git clone https://github.com ~/dotfiles
+cd ~/dotfiles
+./install.sh
 ```
-
